@@ -1,0 +1,354 @@
+{
+  "query": "Sam Altman",
+  "source": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Sam_Altman",
+    "wikipedia_lang": "en",
+    "wikidata": "https://www.wikidata.org/wiki/Q7407093",
+    "wikidata_id": "Q7407093",
+    "fetched_at": "2026-07-15T02:50:11Z"
+  },
+  "name": {
+    "common": "Sam Altman",
+    "full_birth_name": "Samuel Harris Altman",
+    "nicknames": [],
+    "aliases": [
+      "Samuel Altman",
+      "Samuel Harris Altman",
+      "Sam Harris Altman"
+    ],
+    "short_description": "American entrepreneur and investor (born 1985)"
+  },
+  "personal": {
+    "gender": "male",
+    "birth": {
+      "date": "1985-04-22",
+      "place": {
+        "wikidata_id": "Q1297",
+        "name": "Chicago",
+        "wikipedia": "https://en.wikipedia.org/wiki/Chicago"
+      }
+    },
+    "death": null,
+    "citizenship": [
+      "United States"
+    ],
+    "languages": [
+      "English"
+    ],
+    "net_worth": null
+  },
+  "career": {
+    "occupations": [
+      "businessperson",
+      "programmer",
+      "entrepreneur",
+      "chief executive officer"
+    ],
+    "employers": [
+      {
+        "wikidata_id": "Q2616400",
+        "name": "Q2616400",
+        "wikipedia": "https://en.wikipedia.org/wiki/Y_Combinator"
+      },
+      {
+        "wikidata_id": "Q111759432",
+        "name": "Reddit Inc.",
+        "wikipedia": null
+      },
+      {
+        "wikidata_id": "Q6675901",
+        "name": "Loopt",
+        "wikipedia": "https://en.wikipedia.org/wiki/Loopt"
+      },
+      {
+        "wikidata_id": "Q21708200",
+        "name": "OpenAI",
+        "wikipedia": "https://en.wikipedia.org/wiki/OpenAI"
+      }
+    ],
+    "positions_held": [
+      {
+        "title": "président-directeur général",
+        "of": null,
+        "start": "2023-11",
+        "end": null
+      }
+    ],
+    "business": {
+      "founded": [
+        {
+          "name": "OpenAI",
+          "wikidata_id": "Q21708200",
+          "wikipedia": "https://en.wikipedia.org/wiki/OpenAI",
+          "inception": "2015-12-08"
+        },
+        {
+          "name": "Worldcoin",
+          "wikidata_id": "Q118868596",
+          "wikipedia": "https://en.wikipedia.org/wiki/World_(blockchain)",
+          "inception": "2019-01-01"
+        },
+        {
+          "name": "Merge Lab",
+          "wikidata_id": "Q135905948",
+          "wikipedia": null,
+          "inception": "2025-01-01"
+        },
+        {
+          "name": "Hydrazine Capital",
+          "wikidata_id": "Q136430966",
+          "wikipedia": null,
+          "inception": "2012-04-01"
+        }
+      ],
+      "ceo_of": [
+        {
+          "name": "Loopt",
+          "wikidata_id": "Q6675901",
+          "wikipedia": "https://en.wikipedia.org/wiki/Loopt",
+          "inception": "2005-01-01"
+        },
+        {
+          "name": "OpenAI",
+          "wikidata_id": "Q21708200",
+          "wikipedia": "https://en.wikipedia.org/wiki/OpenAI",
+          "inception": "2015-12-08"
+        }
+      ],
+      "chairperson_of": [
+        {
+          "name": "Oklo",
+          "wikidata_id": "Q110706493",
+          "wikipedia": "https://en.wikipedia.org/wiki/Oklo_Inc.",
+          "inception": null
+        }
+      ],
+      "board_member_of": [
+        {
+          "name": "OpenAI",
+          "wikidata_id": "Q21708200",
+          "wikipedia": "https://en.wikipedia.org/wiki/OpenAI",
+          "inception": "2015-12-08"
+        }
+      ],
+      "owner_of": []
+    }
+  },
+  "education": [
+    {
+      "wikidata_id": "Q41506",
+      "name": "Stanford University",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stanford_University"
+    },
+    {
+      "wikidata_id": "Q6224030",
+      "name": "John Burroughs School",
+      "wikipedia": "https://en.wikipedia.org/wiki/John_Burroughs_School"
+    }
+  ],
+  "family": {
+    "father": null,
+    "mother": null,
+    "spouses": [
+      {
+        "wikidata_id": "Q140342511",
+        "name": "Oliver Mulherin",
+        "wikipedia": null
+      }
+    ],
+    "partners": [],
+    "children": [],
+    "siblings": [
+      {
+        "wikidata_id": "Q136430975",
+        "name": "Jack Altman",
+        "wikipedia": "https://en.wikipedia.org/wiki/Jack_Altman_(investor)"
+      },
+      {
+        "wikidata_id": "Q136430980",
+        "name": "Q136430980",
+        "wikipedia": null
+      }
+    ]
+  },
+  "awards": [
+    "honorary doctorate"
+  ],
+  "social": {
+    "twitter_x": [
+      {
+        "handle": "sama",
+        "url": "https://x.com/sama"
+      }
+    ],
+    "instagram": [
+      {
+        "handle": "sama",
+        "url": "https://www.instagram.com/sama"
+      }
+    ],
+    "facebook": [
+      {
+        "handle": "samhaltman",
+        "url": "https://www.facebook.com/samhaltman"
+      }
+    ],
+    "official_website": [
+      "https://blog.samaltman.com/"
+    ]
+  },
+  "photos": {
+    "main": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Meeting_with_Masayoshi_Son_and_Sam_Altman_%28February_3%2C_2025%29_%283x4_cropped_on_Altman%29.jpg",
+    "additional": [
+      {
+        "file": "File:The Prime Minister meets with AI developers.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/The_Prime_Minister_meets_with_AI_developers.jpg",
+        "width": 6000,
+        "height": 4000
+      },
+      {
+        "file": "File:SlavaBlazerPhotography-31.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/SlavaBlazerPhotography-31.jpg",
+        "width": 4638,
+        "height": 3092
+      },
+      {
+        "file": "File:Sam Altman speaking at TED.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Sam_Altman_speaking_at_TED.jpg",
+        "width": 2184,
+        "height": 2633
+      },
+      {
+        "file": "File:Nancy Pelosi GLAAD 2017 2 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Nancy_Pelosi_GLAAD_2017_2_%28cropped%29.jpg",
+        "width": 765,
+        "height": 510
+      },
+      {
+        "file": "File:Meeting with Masayoshi Son and Sam Altman (February 3, 2025) (3x4 cropped on Altman).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Meeting_with_Masayoshi_Son_and_Sam_Altman_%28February_3%2C_2025%29_%283x4_cropped_on_Altman%29.jpg",
+        "width": 390,
+        "height": 520
+      }
+    ]
+  },
+  "biography": {
+    "summary": "Samuel Harris Altman is an American entrepreneur and investor who has been the chief executive officer (CEO) of the artificial intelligence company OpenAI since 2019.",
+    "full_text": "Samuel Harris Altman (born April 22, 1985) is an American entrepreneur and investor who has been the chief executive officer (CEO) of the artificial intelligence company OpenAI since 2019.\nAltman attended Stanford University for two years before he dropped out and co-founded Loopt, a smartphone geosocial networking application. Loopt was acquired by Green Dot Corporation for $43.4 million in March 2012. In 2011, Altman joined Y Combinator, a technology startup accelerator and venture capital firm, and was the company's president from 2014 to 2019. He is a billionaire with many investments including Reddit, Worldcoin, Helion Energy and Instacart.\nAltman co-founded OpenAI in 2015 and became its CEO in 2019, a role that made him a prominent figure of the AI boom. He supervised the launch of ChatGPT in November 2022. In 2023, he was ousted by the organization's board of directors for not being \"consistently candid\". The move was met with significant backlash from employees and investors, resulting in Altman's reinstatement five days later and the formation of a new board.\n\n\n== Early life and education ==\nAltman was born in Chicago on April 22, 1985, to a Jewish American family. His mother Connie Gibstine is a dermatologist and his father Jerry Altman was a real estate broker. He is the eldest of four siblings: he has two brothers, Max and Jack; and a sister, Ann. His paternal great-grandfather was born in Płock, Poland. In 1989, the Altman family moved to Jerry's hometown of Clayton, Missouri.\nAt eight, Altman received his first computer—an Apple Macintosh—and began learning how to code and disassemble and examine computer hardware. He attended John Burroughs School, a private institution in Ladue, Missouri. In 2005, after studying computer science for two years at Stanford University in Stanford, California, he dropped out without earning a bachelor's degree.\n\n\n== Business career ==\n\n\n=== Early career ===\nIn 2005, at the age of 19, Altman co-founded Loopt, a location-based social networking mobile application. As CEO, he raised more than $30 million in venture capital for the company, including an initial investment of $5 million from Patrick Chung of Xfund and his team at New Enterprise Associates, followed by investments from Sequoia Capital and Y Combinator. The company bought geolocation data from cellular providers and attempted to make an early social network for users to see where their friends were in real time. The board of Loopt had two attempts to remove Altman from his role as CEO, but Altman's supporters defended him and stated the attempts were not serious. In March 2012, after Loopt failed to gain significant user traction, the company was acquired by the Green Dot Corporation for $43.4 million.\n\n\n=== Y Combinator ===\nIn 2011, Altman became a partner at startup accelerator Y Combinator (YC), initially working on a part-time basis. In February 2014, he became president of YC, replacing YC co-founder Paul Graham, who had been his mentor. Altman aimed to expand YC to fund 1,000 new companies per year and sought to broaden the types of companies funded, particularly focusing on \"hard technology\" startups. In October 2015, Altman was involved in expanding YC's scope. He invested in multiple startups such as Stripe, Inc.. In September 2016, Altman's role at YC expanded to president of YC Group, which included Y Combinator and other units. By 2018, Altman's role at OpenAI made him less often present at YC, and several YC partners had complained to Graham that Altman was using his role to have the priority in investment opportunities. Graham said that Altman had agreed to leave YC, but was resisting in practice.\nYC moved its headquarters to San Francisco in 2019. In March, Altman and YC began to falsely claim that Altman had transitioned from president to a less hands-on role as chairman of the board, allowing him to focus on OpenAI. Graham was \"unambiguous that Altman was removed because of Y.C. partners' mistrust.\"\n\n\n=== Investor ===\n\nAs of June 2024, Altman's investment portfolio includes stakes in over 400 companies, valued at around $2.8 billion. Some of these investments intersect with companies doing business with OpenAI, which has raised questions about potential conflicts of interest. OpenAI's chairman of the board, Bret Taylor, maintained that Altman has been transparent about his investments.\nIn April 2012, Altman co-founded Hydrazine Capital with his brother, Jack Altman.  The initial $21 million fund included a large part of the $5 million he got from selling Loopt, but most came from Peter Thiel, his mentor and main backer in Silicon Valley. Sam Altman invested 75 percent of the money in Y-Combinator companies. In 2023, when Hydrazine launched its fourth fund, the University of Michigan endowment was the only outside investor. Its investments in Hydrazine were the largest the endowment has made. Altman debuted on the Bloomberg Billionaires Index in March 2024 with an estimated net worth of $2 billion, primarily from his venture capital funds related to Hydrazine Capital. He was invited to attend the Bilderberg Meeting in 2016, 2022, and 2023.\n\n\n==== Biotech ====\nAltman has several other investments in companies including Humane, which was developing a wearable AI-powered device; Retro Biosciences, a research company aiming to extend human life by 10 years; Boom Technology, a supersonic airline developer; Cruise, a self-driving car company later acquired by General Motors; and Helion Energy, an American fusion research company.\nDuring the COVID-19 pandemic, Altman helped fund and create Project Covalence to help researchers rapidly launch clinical trials in partnership with TrialSpark, a clinical trial startup. During the depositor run on Silicon Valley Bank in mid-March 2023, Altman provided capital to multiple startups. Altman invests in technology startups and nuclear energy companies. Some of his portfolio companies include Airbnb, Stripe, and Retro Biosciences. Along with Peter Thiel, Altman was an early seed investor in Minicircle, \"a longevity biotech company focused on developing gene therapies to extend human lifespans.\" He also invested in charter city projects Próspera and Praxis, which have gotten additional financial support from author and former Coinbase CTO Balaji Srinivasan. Both cities have been linked by various publications and journalists to the Network State movement.\n\n\n==== Reddit ====\nFor eight days in 2014, Altman was the CEO of Reddit, a social media company, after CEO Yishan Wong resigned. On July 10, 2015, he announced the return of Steve Huffman as CEO. He remained on its board until 2022. Altman invested in multiple rounds of funding for Reddit (in 2014, 2015, and 2021). Prior to Reddit's initial public offering in 2024, Altman was listed as its third-largest shareholder, with around 9% ownership.\n\n\n==== Worldcoin ====\n\nIn 2019, Altman co-founded the for-profit company Tools For Humanity with Alex Blania (CEO) and others. The company promoted the Worldcoin cryptocurrency and eye-scanning systems to provide proof of personhood and authentication. However, it has engaged in deceptive marketing practices to drive sign-ups. By 2023, Tools For Humanity had scanned two million people's eyes and raised $250 million from several investors, including Andreessen Horowitz and Sam Bankman-Fried.\nKenya was one of the first countries to register WorldCoin. The promise of free money led to rapid growth in Kenya until WorldCoin promotion was paused by regulators. Citing legal concerns over biometric data privacy and potential fraud concerns, regulators in France, the United Kingdom, Bavaria, South Korea,  Spain, Portugal, and Hong Kong have investigated or suspended WorldCoin. WorldCoin has never been offered in the United States and the company limits its disclosures due to regulatory scrutiny.\n\n\n==== Energy investments ====\nAltman is chairman of the board for Helion Energy, a company focused on developing nuclear fusion. He also invested in Exowatt, a solar energy startup that aims to provide clean energy to data centers. In March 2021, Altman and investment banker Michael Klein co-founded AltC Acquisition Corp, a special-purpose acquisition company (SPAC), where he was also the CEO. In May 2024, the nuclear fission company Oklo Inc. completed a merger with the SPAC to become a public company. Altman remained as chairman of Oklo following the merger until stepping down in April 2025 to \"avoid conflict of interest\" and \"open up opportunities for future deals between OpenAI and Oklo.\"\n\n\n=== OpenAI ===\n\n\n==== OpenAI begins ====\nOpenAI was initially founded as a nonprofit organization by Altman, Greg Brockman, Elon Musk, Jessica Livingston, Peter Thiel, Microsoft, Amazon Web Services, Infosys, and YC Research. Altman tenaciously recruited Ilya Sutskever and Dario Amodei by giving them attention and offering YC stock. In his early conversations with Musk, he framed OpenAI as competing against Google's AI development. Google was far ahead; Musk and Altman modeled their strategy after the Manhattan Project with an emphasis on recruiting AI technology leaders and convincing the world that they were protecting against the AI threat.\nWhen OpenAI launched in 2015, it had raised pledges for $1 billion. In 2019, OpenAI said that $130 million of the pledged funds had been collected. TechCrunch reported that YC Research never contributed any of their pledged funds.\nAltman said in 2015 that they were partly motivated by concerns about AI safety and existential risk from artificial general intelligence. Altman highlighted the importance of open-source and making AI for collective good for humanity, above financial stakeholders in response to mitigation of risk. Altman noted it will be a decades-long project that eventually surpasses human intelligence. Walter Isaacson opined that Altman had \"Musk-like intensity\".\n\n\n==== Deepening investment in OpenAI ====\nIn 2018, Musk, a long-time personal friend of Altman's, resigned from his Board of Directors seat, citing \"a potential future conflict [of interest]\" with his role as CEO of Tesla due to Tesla's AI development for self-driving cars. In February 2024, Musk sued OpenAI and Altman, alleging they broke the company's founding agreement by prioritizing profit over benefit to humanity. OpenAI executives, including Altman, dismissed these claims in a blog post. The post said that the startup received only $45 million from Musk instead of his pledged $1 billion, and that Musk proposed to merge it with Tesla.\nIn March 2019, Altman left Y Combinator and began focusing full-time as CEO of OpenAI. Through 2017, Brockman and Sutskever oversaw the day to day business and Altman touched base approximately once a week. Sutskever opposed Altman moving to an AI role because Altman's motivation were unclear and it opened the possibility of an \"AI dictator\". The three leaders made an informal agreement that Altman would step down if the other two requested. OpenAI planned to spend $1 billion \"within five years, and possibly much faster\". Altman stated that even a billion dollars may turn out to be insufficient, and that the lab may ultimately need \"more capital than any non-profit has ever raised\" to achieve artificial general intelligence (AGI).\n\n\n==== Release of ChatGPT ====\nIn December 2022, OpenAI received widespread media coverage after launching a free preview of ChatGPT, a new AI chatbot based on GPT-3.5. According to OpenAI, the preview received over a million signups within the first five days. According to anonymous sources cited by Reuters in December 2022, OpenAI Global, LLC was projecting $200 million of revenue in 2023 and $1 billion in revenue in 2024.\n\nAltman testified before the United States Senate Judiciary Subcommittee on Privacy, Technology and the Law on May 16, 2023, about issues of AI oversight. After the success of ChatGPT, Altman made a world tour in May 2023, during which he visited 22 countries and met multiple leaders and diplomats, including British prime minister Rishi Sunak, French president Emmanuel Macron, Spanish prime minister Pedro Sánchez, German chancellor Olaf Scholz, Indian prime minister Narendra Modi, South Korean president Yoon Suk-yeol, Israeli president Isaac Herzog, and European Commission president Ursula von der Leyen. Altman was named one of the 100 most influential people in the world by Time magazine. Altman stated that being CEO was fun until the release of ChatGPT; then the decisions became much more difficult.\n\nThe emergence of the Chinese AI company DeepSeek led major Chinese tech firms to embrace an open-source strategy, intensifying competition with OpenAI. Altman acknowledged the uncertainty regarding U.S. government approval for AI cooperation with China, but emphasized the importance of fostering dialogue between technological leaders in both nations.\n\n\n==== Removal and reinstatement as OpenAI CEO ====\n\nOn November 17, 2023, OpenAI's board, composed of researcher Helen Toner, Quora CEO Adam D'Angelo, AI governance advocate Tasha McCauley, and, most prominently in the firing, OpenAI co-founder and chief scientist Ilya Sutskever, announced that they had made the decision to remove Altman as CEO and Greg Brockman from the board, both of whom were co-founders. The announcement cited that Altman \"was not consistently candid in his communications\". In response, Brockman resigned from his role as President of OpenAI. According to The New Yorker, Altman returned to his home and coordinated with consultant Chris Lehane, Airbnb executive Brian Chesky, and a team of staff to implement a strategy for his reinstatement. Altman stated that his team was focused on damaging interim CEO Mira Murati's reputation. The day after Altman was removed, the board discussed bringing him back to OpenAI.\nOn November 20, 2023, Microsoft CEO Satya Nadella announced that Altman would be joining Microsoft to lead a new advanced AI research team. Two days later, OpenAI employees published an open letter to the board threatening to leave OpenAI and join Microsoft, where all employees had been promised jobs, unless all board members step down and reinstate Altman as CEO. 505 employees initially signed, which later grew to over 700 out of 770 total employees. This included Ilya Sutskever, who initially advocated for firing Altman, but then stated on Twitter \"I regret my participation in the board's actions.\" On November 20, the board reached an agreement where most of the existing board members departed, an independent investigation into Altman's conduct was planned and Altman and Brockman returned to their roles. On November 21, 2023, after continued negotiations, Altman and Brockman returned to the company.  D'Angelo remained on the board and was joined by Bret Taylor (as chairman) and Lawrence Summers. Brockman took a sabbatical from August 2024 to November 2024.\nIn May 2024, after OpenAI's non-disparagement agreements were exposed, Altman was accused of lying when claiming to have been unaware of the equity cancellation provision for departing employees who don't sign the agreement. Also in May, former board member Helen Toner explained the board's rationale for firing Altman in November 2023. She stated that Altman had withheld information, for example by not informing the board in advance of ChatGPT's release and by not disclosing his ownership of OpenAI's startup fund. She also alleged that two executives in OpenAI had reported \"psychological abuse\" from Altman, and provided screenshots and documentation to support their claims. She said that many employees feared retaliation if they didn't support Altman, and that when Altman was Loopt's CEO, the management team asked twice to fire him for what they called \"deceptive and chaotic behavior\".\n\n\n==== Elon Musk lawsuit ====\n\nOn April 27, 2026, jury selection began in OpenAI co-founder Elon Musk's lawsuit against OpenAI and its current executives, including Altman. On April 28, 2026, trial testimony was by now underway, with Elon Musk beginning his testimony against Altman and OpenAI. On April 30, 2026 Musk would enter his third day of testimony. Musk ultimately lost the case, with the jury unanimously agreeing he waited too long to file suit against Altman and OpenAI.\n\n\n== Political engagement ==\n\nAltman had contemplated running for governor of California in the 2018 election, but later decided not to enter. In 2018, Altman announced \"the United Slate\", a political project to improve U.S. housing and healthcare policy. In 2019, Altman held a fundraiser at his home in San Francisco for 2020 Democratic presidential candidate and fellow tech entrepreneur Andrew Yang. In May 2020, Altman donated $250,000 to American Bridge 21st Century, a super PAC supporting Democratic presidential candidate Joe Biden.\nAltman supports universal basic income (UBI). In 2021, he published a blog post titled \"Moore's Law for Everything\", which stated his belief that within ten years, AI could generate enough value to fund a UBI of $13,500 per year to every adult in the United States. In 2024, he suggested a new kind of UBI called \"universal basic compute\" to give everyone a \"slice\" of ChatGPT's computing power. In 2023, Altman was involved in boosting Representative Dean Phillips as he prepared a challenge to President Joe Biden for the Democratic nomination. On November 18, 2024, San Francisco Mayor-Elect Daniel Lurie named him to his transition team. In December 2024, Altman donated $1 million to the Inaugural Fund for President Donald Trump. Altman hosted a fundraiser in San Francisco on March 20, 2025, for Senator Mark Warner, a Democrat up for re-election in 2026 in Virginia.\nOn July 4, 2025, Altman said that he believed in \"techno-capitalism\" and found himself increasingly \"politically homeless\", criticizing the Democratic Party for no longer encouraging a \"culture of innovation and entrepreneurship\". In September 2025, Altman was interviewed by Tucker Carlson. The interview covered the death of former OpenAI researcher Suchir Balaji and the ideal moral alignment of AI.\n\n\n== Personal life ==\nAltman has been a vegetarian since childhood. He is gay, which he first disclosed at 17 in high school, where he spoke out after some students objected to a National Coming Out Day speaker. He dated Loopt co-founder Nick Sivo for nine years. They broke up shortly after the company was acquired in 2012.\nAccording to Keach Hagey, Altman met his future husband Oliver Mulherin \"in Peter Thiel's hot tub at 3 a.m.\" in 2015. Mulherin was a computer science student at the University of Melbourne at the time and later became an engineer. He worked on AI projects in Australia before moving to the United States to work for the dementia detection startup SPARK Neuro. Altman married Mulherin in January 2024 at their estate in Hawaii; the couple also live in Russian Hill, San Francisco and often spend weekends in Napa, California. The couple has a son, who was born in 2025 via surrogacy. \nAltman and Mulherin committed to giving away most of their wealth by signing The Giving Pledge in May 2024. Altman enjoys prepping and said in 2016, \"I have guns, gold, potassium iodide, antibiotics, batteries, water, gas masks from the Israeli Defense Force, and a big patch of land in Big Sur I can fly to.\" \nIn January 2025, Altman's sister Ann Altman filed a lawsuit alleging sexual abuse by Altman in the U.S. District Court for the Eastern District of Missouri in St. Louis. The lawsuit alleges that the abuse started when Ann was aged three and Sam was 12. Sam Altman, along with his mother Connie and younger brothers Max and Jack, issued a joint statement denying the allegations and claiming that Ann is mentally ill and \"continues to demand money from us\" despite being financially supported by the Altman family.\nAltman has served on the board of three Hong Kong– and Singapore-based SPAC companies named Bridgetown (sponsored by Thiel Capital and Richard Li's Pacific Century) alongside Matt Danzeisen, chairman of the SPACs and spouse of Thiel. Like Danzeisen, Altman was mentioned as a friend in Thiel's circle by BuzzFeed News in 2017. He thanked Danzeisen for contributing to his essays on development of AI and China. At a birthday party Thiel organized for Danzeisen (\"on a balmy mid-November evening\" in 2023), Thiel warned Altman that half of Altman's subordinates at OpenAI, who had supposedly been \"programmed\" by Eliezer Yudkowsky, wanted to remove Altman.\nOn April 10, 2026, a 20-year-old man from The Woodlands, Texas, was arrested on suspicion of throwing a Molotov cocktail at the gate of Altman's home in San Francisco and starting a fire. Altman was uninjured. In a blog post, without any public indication of a motive from police, Altman sought to connect the action to opposition to artificial intelligence and mentioned \"an incendiary article written about me a few days ago\", apparently referring to a New Yorker investigation by Ronan Farrow and Andrew Marantz. He also called for a \"de-escalation\" of the debate around AI. San Francisco Mayor Daniel Lurie expressed opposition to the attack, and although some social media posts from AI opponents endorsed the attack, activist organizations, such as Stop AI, denounced it. Two days later, shots were fired at the same home from a person in a car. Police arrested two in connection with the shooting.\nAltman has described his experiences with psychedelic drugs. He says that these experiences have been transformative, changing him from a formerly \"very anxious, unhappy person\" to feeling like a \"very calm person now\". Altman is the chairman of the psychedelic pharmaceutical startup Journey Colab, which is developing psychedelics such as mescaline (JOUR-5700) for medical use.\n\n\n== References ==\n\n\n== Further reading ==\nHagey, Keach (2025). The Optimist: Sam Altman, OpenAI, and the Race to Invent the Future. W. W. Norton & Company. ISBN 978-1-324-07596-7.\n\n\n== External links ==\n Media related to Sam Altman at Wikimedia Commons\n Quotations related to Sam Altman at Wikiquote\nOfficial website\nAppearances on C-SPAN",
+    "rewrites": [
+      {
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "rewritten_at": "2026-07-15T03:00:01Z",
+        "source_chars_used": 12000,
+        "text": "# Sam Altman: The Man Steering the AI Revolution\n\nSamuel Harris Altman, born April 22, 1985, has become one of the defining figures of the artificial intelligence era as CEO of OpenAI, a role he's held since 2019. But his path to the top of the tech world started long before ChatGPT became a household name.\n\n## A Midwestern Start\n\nAltman entered the world in Chicago, born into a Jewish American family. His mother, Connie Gibstine, worked as a dermatologist, while his father, Jerry Altman, made his living as a real estate broker. Sam is the oldest of four kids—he's got two brothers, Max and Jack, and a sister named Ann. Tracing the family tree back further, his paternal great-grandfather hailed from Płock, Poland. In 1989, when Sam was just four, the family relocated to Clayton, Missouri—Jerry's hometown.\n\nThe tech bug bit early: at age eight, Altman got his hands on an Apple Macintosh and immediately started teaching himself to code, along with taking apart hardware to see how it worked. He went on to attend John Burroughs School, a private school in Ladue, Missouri, before heading to Stanford University to study computer science. But after just two years, in 2005, he made the decision to drop out—never finishing his bachelor's degree.\n\n## Building Loopt and Learning the Ropes\n\nThat same year, at only 19 years old, Altman co-founded Loopt, a location-based social networking app for smartphones. As CEO, he proved himself a capable fundraiser, pulling in more than $30 million in venture capital. The money started flowing with a $5 million initial investment from Patrick Chung of Xfund and his colleagues at New Enterprise Associates, followed by backing from Sequoia Capital and Y Combinator. Loopt's concept was ahead of its time in some ways—buying geolocation data from cellular carriers to let users track their friends in real time.\n\nRunning the company wasn't without turbulence. The board attempted to oust Altman from the CEO position not once but twice, though his supporters rallied behind him and dismissed the attempts as not serious threats. Ultimately, though, Loopt struggled to gain real traction with users, and in March 2012, Green Dot Corporation bought the company for $43.4 million.\n\n## Rising Through Y Combinator\n\nAltman's next chapter began in 2011 when he joined Y Combinator (YC) as a part-time partner. His role grew quickly, and by February 2014 he'd become president of YC, taking over from co-founder Paul Graham—who had also served as his mentor. Altman had big ambitions for the accelerator, aiming to fund 1,000 new companies annually and pushing to diversify the kinds of startups YC backed, with a particular interest in \"hard technology.\"\n\nBy October 2015, he was actively expanding YC's reach, and his own investment portfolio grew to include companies like Stripe, Inc. His influence within the organization kept climbing—come September 2016, he was promoted to president of the entire YC Group, overseeing Y Combinator alongside other business units.\n\nBut as Altman's attention shifted toward OpenAI starting around 2018, cracks began to show. He was showing up less at YC, and several partners complained to Graham that Altman was leveraging his position to get first dibs on promising investment opportunities. Graham later said Altman had agreed to step back but was dragging his feet on actually doing so.\n\nWhen YC relocated its headquarters to San Francisco in 2019, the situation came to a head. That March, Altman and YC put out a story that he was simply transitioning from president to a lighter chairman role to focus on OpenAI—but this wasn't quite the truth. Graham was later blunt about what really happened: Altman was pushed out because YC partners had lost trust in him.\n\n## Building an Empire of Investments\n\nAltman's investment appetite has only grown over time. As of June 2024, he holds stakes in more than 400 companies, a portfolio valued around $2.8 billion. Interestingly, some of these investments overlap with companies that do business with OpenAI itself, raising eyebrows about potential conflicts of interest. OpenAI's board chairman, Bret Taylor, has pushed back on these concerns, insisting Altman has been upfront about his holdings.\n\nBack in April 2012, Altman teamed up with his brother Jack to launch Hydrazine Capital. The fund started with $21 million—a chunk of it from the Loopt sale proceeds, but the majority coming from Peter Thiel, who served as both mentor and primary Silicon Valley backer for Altman. True to his YC roots, Altman funneled 75 percent of that money into Y Combinator companies. By 2023, when Hydrazine launched its fourth fund, the University of Michigan's endowment stepped in as the sole outside investor—marking the largest investment the endowment had ever made in a single fund.\n\nAll this wealth-building eventually landed Altman on the Bloomberg Billionaires Index in March 2024, with an estimated net worth of $2 billion, largely tied to his Hydrazine Capital ventures. His growing stature in elite circles is reflected in invitations to the exclusive Bilderberg Meeting in 2016, 2022, and 2023.\n\n### Betting on Biotech and Beyond\n\nAltman's investment interests span far beyond software. He's put money into Humane (a wearable AI device maker), Retro Biosciences (which aims to extend human lifespan by a decade), Boom Technology (supersonic aircraft), Cruise (self-driving cars, later acquired by General Motors), and Helion Energy (fusion research).\n\nDuring the COVID-19 pandemic, he helped launch Project Covalence, partnering with clinical trial startup TrialSpark to help researchers get trials up and running quickly. When Silicon Valley Bank faced a depositor run in mid-March 2023, Altman stepped in to provide capital to several affected startups.\n\nHis portfolio also includes stakes in Airbnb and Stripe. Alongside Peter Thiel, he was an early investor in Minicircle, a biotech startup working on gene therapies for longevity. He's also backed the charter city projects Próspera and Praxis—ventures that have also received funding from author and former Coinbase CTO Balaji Srinivasan, and which various journalists have connected to the so-called Network State movement.\n\n### A Brief Stint at Reddit\n\nIn 2014, Altman had an unexpected eight-day run as CEO of Reddit after Yishan Wong stepped down. He then brought back Steve Huffman as CEO on July 10, 2015, and stayed on Reddit's board until 2022. Altman invested in multiple Reddit funding rounds over the years—in 2014, 2015, and 2021. By the time Reddit went public in 2024, Altman had emerged as its third-largest shareholder, holding roughly 9% ownership.\n\n### The Worldcoin Venture\n\nIn 2019, Altman co-founded Tools For Humanity alongside Alex Blania, who serves as CEO. The company's flagship project, Worldcoin, uses eye-scanning technology to verify \"proof of personhood.\" However, the venture has faced criticism for using deceptive marketing tactics to boost sign-ups. By 2023, the company had scanned two million people's eyes worldwide and raised $250 million from investors including Andreessen Horowitz and Sam Bankman-Fried.\n\nKenya became an early adopter of Worldcoin, and the promise of free cryptocurrency drove rapid sign-ups—until regulators stepped in and paused the promotion. Similar regulatory scrutiny has played out across the globe, with France, the United Kingdom, Bavaria, South Korea, Spain, Portugal, and Hong Kong all investigating or suspending Worldcoin over concerns about biometric data privacy and fraud. Notably, Worldcoin has never launched in the United States, and the company remains cautious about its disclosures given the ongoing regulatory attention.\n\n### Energy Bets\n\nAltman chairs the board of Helion Energy, which is working on nuclear fusion technology, and has also invested in Exowatt, a solar startup aiming to power data centers with clean energy. In March 2021, he teamed up with investment banker Michael Klein to create AltC Acquisition Corp, a special-purpose acquisition company (SPAC), serving as its CEO. This SPAC eventually merged with nuclear fission company Oklo Inc. in May 2024, taking it public. Altman stayed on as Oklo's chairman until April 2025, when he stepped down specifically to \"avoid conflict of interest\" and to \"open up opportunities for future deals between OpenAI and Oklo.\"\n\n## The OpenAI Story\n\n### Founding Days\n\nOpenAI started life as a nonprofit, founded by Altman alongside Greg Brockman, Elon Musk, Jessica Livingston, Peter Thiel, along with corporate backers Microsoft, Amazon Web Services, Infosys, and YC Research. Altman worked hard to recruit top talent, luring in Ilya Sutskever and Dario Amodei with both attention and YC stock offers. In pitching the venture to Musk early on, Altman framed OpenAI as a challenger to Google's dominance in AI development—Google had a significant head start at the time. Musk and Altman drew inspiration from the Manhattan Project, focusing on recruiting elite AI talent while positioning themselves publicly as guardians against AI risk.\n\nWhen OpenAI officially launched in 2015, it announced pledges totaling $1 billion. By 2019, though, OpenAI revealed that only $130 million of those pledges had actually materialized—and TechCrunch later reported that YC Research never delivered on its promised contribution at all.\n\nAltman explained in 2015 that safety concerns and worries about existential risk from artificial general intelligence partly drove the founding mission. He emphasized open-source principles and creating AI for humanity's collective benefit, prioritizing this over pure financial interests. He described it as a decades-long undertaking that would eventually produce intelligence surpassing human capability. Biographer Walter Isaacson later remarked that Altman displayed a \"Musk-like intensity\" in pursuing this vision.\n\n### Growing Pains and Musk's Departure\n\nMusk, who had been a close personal friend of Altman's for years, resigned from OpenAI's board in 2018, citing a looming conflict of interest given his role leading Tesla's own AI-driven self-driving car development. Years later, in February 2024, Musk filed a lawsuit against OpenAI and Altman, claiming they had abandoned the organization's founding principles by chasing profit over benefiting humanity. OpenAI executives, Altman included, rejected these accusations in a public blog post, revealing that Musk had actually contributed only $45 million rather than his pledged $1 billion—and that Musk had at one point proposed merging OpenAI with Tesla.\n\nBy March 2019, Altman had left Y Combinator entirely to dedicate himself full-time to leading OpenAI. Prior to that transition, through 2017, Brockman and Sutskever had handled the daily operations while Altman checked in roughly once a week. Notably, Sutskever had reservations about Altman taking a more central role, worried about unclear motivations and the risk of creating an \"AI dictator.\" The three leaders reportedly made an informal pact: Altman would step down if both of the others requested it. At the time, OpenAI planned to invest $1 billion \"within five years, and possibly much faster.\" Altman even suggested that a billion dollars might not be enough—achieving artificial general intelligence (AGI) could require \"more capital than any non-profit has ever raised.\"\n\n### ChatGPT Changes Everything\n\nDecember 2022 marked a turning point when OpenAI released a free preview of ChatGPT, built on GPT-3.5, and the reaction was immediate and massive. OpenAI reported over a million signups within"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "date": "1985-04-22",
+      "event": "birth",
+      "details": null
+    },
+    {
+      "date": "2012-04-01",
+      "event": "founded_company",
+      "details": "Hydrazine Capital"
+    },
+    {
+      "date": "2015-12-08",
+      "event": "founded_company",
+      "details": "OpenAI"
+    },
+    {
+      "date": "2019-01-01",
+      "event": "founded_company",
+      "details": "Worldcoin"
+    },
+    {
+      "date": "2023-11",
+      "event": "position_start",
+      "details": "président-directeur général"
+    },
+    {
+      "date": "2025-01-01",
+      "event": "founded_company",
+      "details": "Merge Lab"
+    }
+  ],
+  "related_links": {
+    "similar_wikipedia_pages": [
+      {
+        "title": "OpenAI",
+        "url": "https://en.wikipedia.org/wiki/OpenAI"
+      },
+      {
+        "title": "Y Combinator",
+        "url": "https://en.wikipedia.org/wiki/Y_Combinator"
+      },
+      {
+        "title": "Alex Blania",
+        "url": "https://en.wikipedia.org/wiki/Alex_Blania"
+      },
+      {
+        "title": "Ilya Sutskever",
+        "url": "https://en.wikipedia.org/wiki/Ilya_Sutskever"
+      },
+      {
+        "title": "Jessica Livingston",
+        "url": "https://en.wikipedia.org/wiki/Jessica_Livingston"
+      },
+      {
+        "title": "Greg Brockman",
+        "url": "https://en.wikipedia.org/wiki/Greg_Brockman"
+      },
+      {
+        "title": "Roman Sevast",
+        "url": "https://en.wikipedia.org/wiki/Roman_Sevast"
+      },
+      {
+        "title": "Tools For Humanity",
+        "url": "https://en.wikipedia.org/wiki/Tools_For_Humanity"
+      },
+      {
+        "title": "Mira Murati",
+        "url": "https://en.wikipedia.org/wiki/Mira_Murati"
+      },
+      {
+        "title": "Emmett Shear",
+        "url": "https://en.wikipedia.org/wiki/Emmett_Shear"
+      },
+      {
+        "title": "Removal of Sam Altman from OpenAI",
+        "url": "https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI"
+      },
+      {
+        "title": "List of Y Combinator startups",
+        "url": "https://en.wikipedia.org/wiki/List_of_Y_Combinator_startups"
+      }
+    ],
+    "other_languages": {
+      "af": "Sam Altman",
+      "ar": "سام ألتمان",
+      "arz": "سام التمان",
+      "as": "ছেম অল্টমেন",
+      "az": "Sem Altman",
+      "bcl": "Sam Altman",
+      "be": "Сэм Альтман",
+      "bg": "Сам Олтман",
+      "bjn": "Sam Altman",
+      "bn": "স্যাম অল্টম্যান",
+      "bs": "Sam Altman",
+      "ca": "Sam Altman",
+      "ckb": "سام ئاڵتمان",
+      "cs": "Sam Altman",
+      "da": "Sam Altman",
+      "de": "Sam Altman",
+      "el": "Σαμ Άλτμαν",
+      "eo": "Sam Altman",
+      "es": "Sam Altman",
+      "et": "Sam Altman"
+    }
+  }
+}

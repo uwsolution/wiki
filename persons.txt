@@ -1,0 +1,24 @@
+# 20 самых известных личностей — по одному имени в строке.
+# Строки с # игнорируются. Можно писать на любом языке, но имя должно
+# находиться поиском Wikipedia выбранного языка. Язык задаётся
+# в .env (WIKI_LANG=en) или флагом --lang (флаг в приоритете).
+Elon Musk
+Bill Gates
+Steve Jobs
+Mark Zuckerberg
+Jeff Bezos
+Warren Buffett
+Sam Altman
+Jensen Huang
+Tim Cook
+Satya Nadella
+Larry Page
+Sergey Brin
+Barack Obama
+Oprah Winfrey
+Taylor Swift
+Cristiano Ronaldo
+Lionel Messi
+Michael Jordan
+Albert Einstein
+Leonardo da Vinci

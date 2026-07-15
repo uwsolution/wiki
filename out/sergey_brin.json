@@ -1,0 +1,396 @@
+{
+  "query": "Sergey Brin",
+  "source": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Sergey_Brin",
+    "wikipedia_lang": "en",
+    "wikidata": "https://www.wikidata.org/wiki/Q92764",
+    "wikidata_id": "Q92764",
+    "fetched_at": "2026-07-15T02:50:24Z"
+  },
+  "name": {
+    "common": "Sergey Brin",
+    "full_birth_name": "Сергей Михайлович Брин",
+    "nicknames": [],
+    "aliases": [
+      "Sergey Mikhaylovich Brin",
+      "Sergey Mikhailovich Brin"
+    ],
+    "short_description": "American computer scientist (born 1973)"
+  },
+  "personal": {
+    "gender": "male",
+    "birth": {
+      "date": "1973-08-21",
+      "place": {
+        "wikidata_id": "Q649",
+        "name": "Moscow",
+        "wikipedia": "https://en.wikipedia.org/wiki/Moscow"
+      }
+    },
+    "death": null,
+    "citizenship": [
+      "Soviet Union",
+      "United States"
+    ],
+    "languages": [
+      "English",
+      "Russian"
+    ],
+    "net_worth": {
+      "amount": "34000000000",
+      "currency": "United States dollar"
+    }
+  },
+  "career": {
+    "occupations": [
+      "computer scientist",
+      "inventor",
+      "business executive",
+      "technology entrepreneur",
+      "author",
+      "entrepreneur"
+    ],
+    "employers": [
+      {
+        "wikidata_id": "Q20800404",
+        "name": "Alphabet Inc.",
+        "wikipedia": "https://en.wikipedia.org/wiki/Alphabet_Inc."
+      }
+    ],
+    "positions_held": [
+      {
+        "title": "board of directors member",
+        "of": null,
+        "start": "1998",
+        "end": null
+      }
+    ],
+    "business": {
+      "founded": [
+        {
+          "name": "Google Summer of Code",
+          "wikidata_id": "Q1324301",
+          "wikipedia": "https://en.wikipedia.org/wiki/Google_Summer_of_Code",
+          "inception": "2005-01-01"
+        },
+        {
+          "name": "Breakthrough Prize in Mathematics",
+          "wikidata_id": "Q17278380",
+          "wikipedia": "https://en.wikipedia.org/wiki/Breakthrough_Prize_in_Mathematics",
+          "inception": "2013-01-01"
+        },
+        {
+          "name": "Alphabet Inc.",
+          "wikidata_id": "Q20800404",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alphabet_Inc.",
+          "inception": "2015-10-02"
+        },
+        {
+          "name": "New Horizons in Mathematics Prize",
+          "wikidata_id": "Q45310290",
+          "wikipedia": "https://en.wikipedia.org/wiki/New_Horizons_in_Mathematics_Prize",
+          "inception": null
+        },
+        {
+          "name": "H211, LLC",
+          "wikidata_id": "Q90921713",
+          "wikipedia": null,
+          "inception": null
+        },
+        {
+          "name": "Lighter Than Air Research",
+          "wikidata_id": "Q112958228",
+          "wikipedia": null,
+          "inception": "2015-01-01"
+        },
+        {
+          "name": "Google Search",
+          "wikidata_id": "Q9366",
+          "wikipedia": "https://en.wikipedia.org/wiki/Google_Search",
+          "inception": "1997-09-15"
+        },
+        {
+          "name": "Google",
+          "wikidata_id": "Q95",
+          "wikipedia": "https://en.wikipedia.org/wiki/Google",
+          "inception": "1998-09-04"
+        }
+      ],
+      "ceo_of": [],
+      "chairperson_of": [],
+      "board_member_of": [
+        {
+          "name": "Alphabet Inc.",
+          "wikidata_id": "Q20800404",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alphabet_Inc.",
+          "inception": "2015-10-02"
+        }
+      ],
+      "owner_of": [
+        {
+          "wikidata_id": "Q20800404",
+          "name": "Alphabet Inc.",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alphabet_Inc."
+        },
+        {
+          "wikidata_id": "Q137710657",
+          "name": "Dragonfly",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dragonfly_(yacht)"
+        },
+        {
+          "name": "Alphabet Inc.",
+          "wikidata_id": "Q20800404",
+          "wikipedia": "https://en.wikipedia.org/wiki/Alphabet_Inc.",
+          "inception": "2015-10-02"
+        }
+      ]
+    }
+  },
+  "education": [
+    {
+      "wikidata_id": "Q503415",
+      "name": "University of Maryland",
+      "wikipedia": "https://en.wikipedia.org/wiki/University_of_Maryland,_College_Park"
+    },
+    {
+      "wikidata_id": "Q41506",
+      "name": "Stanford University",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stanford_University"
+    },
+    {
+      "wikidata_id": "Q14691919",
+      "name": "Eleanor Roosevelt High School",
+      "wikipedia": "https://en.wikipedia.org/wiki/Eleanor_Roosevelt_High_School_(Maryland)"
+    },
+    {
+      "wikidata_id": "Q5059890",
+      "name": "Johns Hopkins Center for Talented Youth",
+      "wikipedia": "https://en.wikipedia.org/wiki/Center_for_Talented_Youth"
+    }
+  ],
+  "family": {
+    "father": {
+      "wikidata_id": "Q15455589",
+      "name": "Michael Brin",
+      "wikipedia": null
+    },
+    "mother": {
+      "wikidata_id": "Q13377792",
+      "name": "Eugenia Brin",
+      "wikipedia": null
+    },
+    "spouses": [
+      {
+        "wikidata_id": "Q2069573",
+        "name": "Anne Wojcicki",
+        "wikipedia": "https://en.wikipedia.org/wiki/Anne_Wojcicki"
+      },
+      {
+        "wikidata_id": "Q105100778",
+        "name": "Nicole Shanahan",
+        "wikipedia": "https://en.wikipedia.org/wiki/Nicole_Shanahan"
+      }
+    ],
+    "partners": [],
+    "children": [
+      {
+        "wikidata_id": "Q22442744",
+        "name": "Benji Wojin",
+        "wikipedia": null
+      },
+      {
+        "wikidata_id": "Q22442746",
+        "name": "Chloe Wojin",
+        "wikipedia": null
+      }
+    ],
+    "siblings": [
+      {
+        "wikidata_id": "Q105100797",
+        "name": "Sam Brin",
+        "wikipedia": null
+      }
+    ]
+  },
+  "awards": [
+    "Marconi Prize",
+    "Seoul Test of Time Award",
+    "Abramowitz Award",
+    "Computer Pioneer Award",
+    "Asia's Most Influential Singapore",
+    "Financial Times Person of the Year",
+    "Great Immigrants Award"
+  ],
+  "social": {
+    "twitter_x": [
+      {
+        "handle": "sergeybrinn",
+        "url": "https://x.com/sergeybrinn"
+      }
+    ],
+    "wikitree": [
+      {
+        "handle": "Брин-1",
+        "url": "https://www.wikitree.com/wiki/%D0%91%D1%80%D0%B8%D0%BD-1"
+      }
+    ]
+  },
+  "photos": {
+    "main": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Sergey_Brin_Ted_2010_%28cropped%29.jpg",
+    "additional": [
+      {
+        "file": "File:Sergey Brin Ted 2010 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Sergey_Brin_Ted_2010_%28cropped%29.jpg",
+        "width": 1423,
+        "height": 2070
+      },
+      {
+        "file": "File:Sergey Brin (cropped).JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sergey_Brin_%28cropped%29.JPG",
+        "width": 300,
+        "height": 469
+      },
+      {
+        "file": "File:Sergey Brin, Web 2.0 Conference.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Sergey_Brin%2C_Web_2.0_Conference.jpg",
+        "width": 1000,
+        "height": 667
+      },
+      {
+        "file": "File:Schmidt-Brin-Page-20080520.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Schmidt-Brin-Page-20080520.jpg",
+        "width": 2916,
+        "height": 2217
+      }
+    ]
+  },
+  "biography": {
+    "summary": "Sergey Mikhailovich Brin is an American computer scientist and businessman who co-founded Google with Larry Page. He was the president of Google's parent company, Alphabet Inc., until stepping down from the role in 2019. He and Page remain at Alphabet as co-founders, controlling shareholders, and board members. Brin is a centibillionaire and among the richest people in the world.",
+    "full_text": "Sergey Mikhailovich Brin (Russian: Сергей Михайлович Брин; born August 21, 1973) is an American computer scientist and businessman who co-founded Google with Larry Page. He was the president of Google's parent company, Alphabet Inc., until stepping down from the role in 2019. He and Page remain at Alphabet as co-founders, controlling shareholders, and board members. Brin is a centibillionaire and among the richest people in the world.\nBorn into a Russian-Jewish family in Moscow, Soviet Union, Brin immigrated to the United States at the age of six. He earned his bachelor's degree at the University of Maryland, College Park, following in his father's and grandfather's footsteps by studying mathematics as well as computer science. After graduation, in 1993, he enrolled in Stanford University to pursue a PhD in computer science. There, Brin met Page, with whom he built a web search engine. The program became popular at Stanford, and he discontinued his PhD studies to start Google in Susan Wojcicki's garage in Menlo Park, California. In 2023, Brin came out of retirement to contribute to AI research at Alphabet.\n\n\n== Early life and education ==\nBrin was born into a Russian-Jewish family on August 21, 1973, in Moscow, the Soviet Union's capital. Both of Brin's parents, Mikhail and Eugenia Brin (1948–2024),  graduated from Moscow State University (MSU). His father is a retired mathematics professor at the University of Maryland, and his mother was a researcher at NASA's Goddard Space Flight Center.\nThe Brin family lived in a three-room apartment in central Moscow, which they also shared with Sergey's paternal grandmother. In 1977, after returning from a mathematics conference in Warsaw, Poland, Mikhail announced that, because of antisemitism in the Soviet Union, it was time for the family to emigrate. They formally applied for their exit visa in September 1978, and as a result, his father was \"promptly fired\". For related reasons, his mother had to leave her job. For the next eight months, without any steady income, they were forced to take on temporary jobs as they waited, afraid their request would be denied as it was for many refuseniks. In May 1979, they were granted their official exit visas and were allowed to leave the country.\nThe Brin family lived in Vienna and Paris while Mikhail Brin secured a teaching position at the University of Maryland with help from Anatole Katok. During this time, the Brin family received support and assistance from the Hebrew Immigrant Aid Society. They arrived in the United States on October 25, 1979.\nHe attended Eleanor Roosevelt High School. In September 1990, Brin enrolled in the University of Maryland, where he received his Bachelor of Science from the Department of Computer Science in 1993 with honors in computer science and high honors in mathematics at the age of 19. In 1993, he interned at Wolfram Research, the developers of Mathematica.\nBrin began his graduate study in computer science at Stanford University on a graduate fellowship from the National Science Foundation, receiving a Master of Science degree in computer science in 1995. As of 2008, he was on leave from his Doctor of Philosophy studies at Stanford.\n\n\n== Search engine development ==\n\nDuring an orientation for new students at Stanford, he met Larry Page. The two men seemed to disagree on most subjects, but after spending time together they \"became intellectual soul-mates and close friends.\" Brin's focus was on developing data mining systems while Page's was on extending \"the concept of inferring the importance of a research paper from its citations in other papers\". Together, they authored a paper titled \"The Anatomy of a Large-Scale Hypertextual Web Search Engine\".\nTo convert the backlink data gathered by Backrub's web crawler into a measure of importance for a given web page, Brin and Page developed the PageRank algorithm, and realized that it could be used to build a search engine far superior to those existing at the time. The new algorithm relied on a new kind of technology that analyzed the relevance of the backlinks that connected one Web page to another, and allowed the number of links and their rank, to determine the rank of the page. Combining their ideas, they began utilizing Page's dormitory room as a machine laboratory, and extracted spare parts from inexpensive computers to create a device that they used to connect the nascent search engine with Stanford's broadband campus network.\nAfter filling Page's room with equipment, they then converted Brin's dorm room into an office and programming center, where they tested their new search engine designs on the web. The rapid growth of their project caused Stanford's computing infrastructure to experience problems.\nPage and Brin used Page's basic HTML programming skills to set up a simple search page for users, as they did not have a web page developer to create anything visually elaborate. They also began using any computer part they could find to assemble the necessary computing power to handle searches by multiple users. As their search engine grew in popularity among Stanford users, it required additional servers to process the queries. In August 1996, the initial version of Google was made available on the Stanford Web site.\nBy early 1997, the Backrub page described the state as follows:\n\nSome Rough Statistics (from August 29, 1996)\nTotal indexable HTML urls: 75.2306 Million\nTotal content downloaded: 207.022 gigabytes\n...\nBackRub is written in Java and Python and runs on several Sun Ultras and Intel Pentiums running Linux. The primary database is kept on a Sun Ultra series II with 28GB of disk. Scott Hassan and Alan Steremberg have provided a great deal of very talented implementation help. Sergey Brin has also been very involved and deserves many thanks.\n- Larry Page pagecs.stanford.edu\nBackRub already exhibited the rudimentary functions and characteristics of a search engine: a query input was entered and it provided a list of backlinks ranked by importance. Page recalled: \"We realized that we had a querying tool. It gave you a good overall ranking of pages and ordering of follow-up pages.\" Page said that in mid-1998 they finally realized the further potential of their project: \"Pretty soon, we had 10,000 searches a day. And we figured, maybe this is really real.\"\nSome compared Page and Brin's vision to the impact of Johannes Gutenberg, the inventor of modern printing:\n\nIn 1440, Johannes Gutenberg introduced Europe to the mechanical printing press, printing Bibles for mass consumption. The technology allowed for books and manuscripts‍—‌originally replicated by hand‍—‌to be printed at a much faster rate, thus spreading knowledge and helping to usher in the European Renaissance ... Google has done a similar job.\nThe comparison was also noted by the authors of The Google Story: \"Not since Gutenberg ... has any new invention empowered individuals, and transformed access to information, as profoundly as Google.\" Also, not long after the two \"cooked up their new engine for web searches, they began thinking about information that was at the time beyond the web,\" such as digitizing books and expanding health information.\n\n\n== Other roles and interests ==\n\nIn June 2008, Brin invested $4.5 million in Space Adventures, a Virginia-based space tourism company.\nBrin and Page jointly own a customized Boeing 767–200 and a Dassault/Dornier Alpha Jet, and pay $1.3 million a year to house them and two Gulfstream V jets owned by Google executives at Moffett Federal Airfield. The aircraft has scientific equipment installed by NASA to allow experimental data to be collected in flight.\nBrin is a backer of LTA Research & Exploration LLC, an airship maker company. In October 2023, LTA's 124-meter long flagship, Pathfinder 1, became the largest airship since the Hindenburg to receive clearance for flight testing, permitted over the boundaries of Moffett Field and neighboring Palo Alto Airport's airspaces, at a height of up to 460 meters.\nIn 2026, Brin was appointed to the President's Council of Advisors on Science and Technology (PCAST) by President Donald Trump.\n\n\n== Personal life ==\n\nBrin was raised Jewish, but is not religious.\nIn May 2007, Brin married biotech analyst and entrepreneur Anne Wojcicki in the Bahamas. They had a son in late 2008 and a daughter in late 2011. In August 2013, it was announced that Brin and his wife were living separately after Brin had an extramarital affair with a Google Glass colleague. In June 2015, Brin and Wojcicki finalized their divorce.\nOn November 7, 2018, he married Nicole Shanahan, a legal tech founder. They have a daughter, born in late 2018. Brin and Shanahan separated on December 15, 2021, and Brin filed for divorce on January 4, 2022. In summer 2023, the divorce was finalized. The Wall Street Journal reported that a reason for the breakup was a \"brief affair\" in 2021 between Shanahan and Elon Musk.\nBrin's mother, Eugenia, has been diagnosed with Parkinson's disease. In 2008, he decided to make a donation to the University of Maryland School of Medicine, where his mother has received treatment. According to Forbes, Brin has donated over $1 billion to fund research on the disease.\nBrin and Wojcicki, although separated, jointly ran The Brin Wojcicki Foundation until 2014. Since then, Brin has used the Sergey Brin Family Foundation and a donor-advised fund for his philanthropic giving. They donated extensively to The Michael J. Fox Foundation and in 2009 gave $1 million to support the Hebrew Immigrant Aid Society.\nBrin was a donor to Democratic Party candidates and organizations, having donated $5,000 to Barack Obama's 2012 reelection campaign and $30,800 to the DNC. Brin attended the second inauguration of Donald Trump, sitting alongside Donald Trump supporters and other tech moguls. In December 2025, as a result of the 2026 California billionaire tax initiative, Brin and Page, worth a combined $520 billion, terminated or moved 60 limited liability companies that hold their assets out of California.\nBrin is the owner of the superyacht Dragonfly.\nBrin has described his use of and experiences with psychedelic drugs such as psilocybin. He has also invested in psychedelic pharmaceutical companies like Soneira Bio, which is developing ibogaine (SON-001) for potential medical use.\n\n\n== Awards and accolades ==\n\n\n=== 2002–2009 ===\nIn 2002, Brin, along with Larry Page, was named in the MIT Technology Review TR100, as one of the top 100 innovators in the world under the age of 35.\nIn 2003, both Brin and Page received an honorary MBA from IE Business School \"for embodying the entrepreneurial spirit and lending momentum to the creation of new businesses...\".\nIn 2003, Brin and Page were both Award Recipients and National Finalists for the EY Entrepreneur of the Year Award.\nIn 2004, they received the Marconi Prize, and were elected Fellows of the Marconi Foundation. The two men were \"cited for the invention that has fundamentally changed the way information is retrieved today.\"\nIn 2004, Brin received the American Academy of Achievement's Golden Plate Award with Larry Page at a ceremony in Chicago, Illinois.\nIn 2006, Brin was one of the inaugural class of winners of the Great Immigrants Award named by Carnegie Corporation of New York.\n\n\n=== Since 2009 ===\nIn November 2009, Forbes named Brin and Page the fifth most powerful people in the world.\nEarlier that same year, in February, Brin was inducted into the National Academy of Engineering, which is \"among the highest professional distinctions accorded to an engineer ... [and] honors those who have made outstanding contributions to engineering research, practice...\". He was selected specifically, \"for leadership in development of rapid indexing and retrieval of relevant information from the World Wide Web\".\nIn their \"Profiles\" of Fellows, the National Science Foundation included a number of earlier awards:he was a featured speaker at the World Economic Forum and the Technology, Entertainment and Design Conference. ... PC Magazine has praised Google in the Top 100 Web Sites and Search Engines (1998) and awarded Google the Technical Excellence Award, for Innovation in Web Application Development in 1999. In 2000, Google earned a Webby Award, a People's Voice Award for technical achievement, and in 2001, was awarded Outstanding Search Service, Best Image Search Engine, Best Design, Most Webmaster Friendly Search Engine, and Best Search Feature at the Search Engine Watch Awards.\nAs of September 2024, Brin is the tenth-richest person in the world according to Bloomberg, with an estimated net worth of $135 billion.\n\n\n== Appearances in film ==\n\n\n== See also ==\nList of people named in the Epstein files\n\n\n== Notes and references ==\n\n\n=== Notes ===\n\n\n=== References ===\n\n\n== External links ==\n\nSergey Brin on Forbes\nAppearances on C-SPAN\nSergey Brin   on Charlie Rose",
+    "rewrites": [
+      {
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "rewritten_at": "2026-07-15T03:01:10Z",
+        "source_chars_used": 12000,
+        "text": "# Sergey Brin: The Moscow-Born Mind Behind Google\n\nThere's a particular kind of American success story that begins with an escape—and Sergey Mikhailovich Brin's is exactly that. Born on August 21, 1973, in Moscow, in what was still the Soviet Union, Brin would grow up to co-found Google with Larry Page, help steer its parent company Alphabet Inc. as president until stepping down in 2019, and eventually become a centibillionaire ranked among the wealthiest people on the planet. Though he formally retired from day-to-day operations, he never really left: Brin and Page remain co-founders, controlling shareholders, and board members at Alphabet, and in 2023 Brin even came out of retirement to dive back into AI research for the company.\n\n## A Childhood Shaped by Escape\n\nBrin's story begins in a cramped three-room Moscow apartment shared with his parents, Mikhail and Eugenia Brin (1948–2024), and his paternal grandmother. Both parents were Moscow State University graduates—his father would go on to become a mathematics professor at the University of Maryland, while his mother worked as a researcher at NASA's Goddard Space Flight Center.\n\nThe turning point came in 1977. Mikhail Brin returned from a mathematics conference in Warsaw, Poland, and told his family that antisemitism in the Soviet Union had made it impossible to stay—they needed to leave. The family formally applied for an exit visa in September 1978, a move that cost Mikhail his job almost instantly; Eugenia had to quit hers too. For eight anxious months, the family scraped by on temporary work, terrified their application would be rejected like so many other \"refuseniks.\" Relief finally came in May 1979, when they were granted their visas.\n\nThe Brins then spent time in Vienna and Paris while Mikhail lined up a teaching position at the University of Maryland, with help from mathematician Anatole Katok, and support from the Hebrew Immigrant Aid Society. On October 25, 1979, six-year-old Sergey Brin set foot in the United States for the first time.\n\n## From Maryland to Stanford\n\nBrin attended Eleanor Roosevelt High School before enrolling at the University of Maryland in September 1990. Following in the footsteps of both his father and grandfather, he pursued mathematics alongside computer science, graduating in 1993 with honors in computer science and high honors in math—at just 19 years old. That same year, he interned at Wolfram Research, the company behind Mathematica.\n\nBacked by a National Science Foundation graduate fellowship, Brin headed to Stanford University for his PhD in computer science, picking up a master's degree along the way in 1995. By 2008, he was still officially \"on leave\" from those doctoral studies—a leave that, in hindsight, turned out to be permanent, for very good reason.\n\n## The Birth of a Search Engine\n\nIt was at a Stanford orientation for new students that Brin crossed paths with Larry Page. By most accounts, the two disagreed about almost everything at first—yet somehow became, in their own words, \"intellectual soul-mates and close friends.\" Brin threw himself into data mining systems, while Page chased an idea about measuring a research paper's importance through its citations. Together, they wrote a paper called \"The Anatomy of a Large-Scale Hypertextual Web Search Engine\"—a modest title for what would become a world-changing idea.\n\nTheir breakthrough was the PageRank algorithm, which transformed the backlink data gathered by their web crawler, nicknamed Backrub, into a genuine measure of a webpage's importance. The insight was simple but powerful: the number and rank of links pointing to a page could determine that page's own importance. Fueled by this idea, Page's dorm room became a makeshift hardware lab, cobbled together from spare parts of cheap computers, all wired into Stanford's campus network. Brin's dorm room, meanwhile, turned into the software side of the operation—an office and testing ground for their evolving search engine.\n\nThe project grew fast enough to strain Stanford's own computing infrastructure. With no web designer on hand, Page used his basic HTML skills to slap together a bare-bones search page, while the pair scavenged computer parts wherever they could find them to keep up with demand. By August 1996, the first version of what would become Google went live on Stanford's website.\n\nBy early 1997, Backrub's own status page told the story in numbers: 75.2306 million indexable HTML URLs and 207.022 gigabytes of downloaded content, all running on Java and Python across Sun Ultras and Intel Pentiums under Linux. Page credited Scott Hassan and Alan Steremberg for major implementation help—and gave Brin his due too, noting he'd \"also been very involved and deserves many thanks.\"\n\nEven in this rudimentary form, the system behaved like a real search engine: type in a query, get back a list of ranked results. \"We realized that we had a querying tool,\" Page later recalled. \"It gave you a good overall ranking of pages and ordering of follow-up pages.\" By mid-1998, with 10,000 searches rolling in daily, the two began to grasp the scale of what they'd built: \"maybe this is really real,\" as Page put it.\n\nThe comparisons to history's great communication revolutions came quickly. Just as Johannes Gutenberg's 1440 printing press had accelerated the spread of knowledge and helped spark the European Renaissance, commentators argued, Google was doing something similar for the digital age. The authors of *The Google Story* put it plainly: \"Not since Gutenberg... has any new invention empowered individuals, and transformed access to information, as profoundly as Google.\" And even in those early days, Brin and Page were already dreaming past the web itself—toward digitizing books and expanding access to health information.\n\n## Beyond the Search Bar\n\nBrin's curiosity never stayed confined to search algorithms. In June 2008, he invested $4.5 million in Space Adventures, a Virginia-based space tourism outfit. He and Page also jointly own a customized Boeing 767-200 and a Dassault/Dornier Alpha Jet, paying around $1.3 million annually to house these alongside two Gulfstream V jets owned by other Google executives at Moffett Federal Airfield—a fleet that even carries NASA-installed scientific equipment for in-flight data collection.\n\nMore recently, Brin has bankrolled LTA Research & Exploration LLC, an airship-building venture. In October 2023, the company's 124-meter flagship, Pathfinder 1, made headlines as the largest airship since the Hindenburg cleared for flight testing—permitted to fly at altitudes up to 460 meters over Moffett Field and neighboring Palo Alto Airport.\n\nIn 2026, Brin's reach extended into government advising when President Donald Trump appointed him to the President's Council of Advisors on Science and Technology (PCAST).\n\n## Personal Life\n\nRaised Jewish but not religious, Brin's personal life has had its share of headline moments. In May 2007, he married biotech entrepreneur Anne Wojcicki in the Bahamas; the couple had a son in late 2008 and a daughter in late 2011. Their marriage ended after it emerged in August 2013 that Brin had an extramarital affair with a colleague from the Google Glass team; the divorce was finalized in June 2015.\n\nHe remarried on November 7, 2018, this time to legal tech founder Nicole Shanahan, with whom he had a daughter later that year. That relationship, too, came to an end—the couple separated on December 15, 2021, and Brin filed for divorce on January 4, 2022, with the split finalized in the summer of 2023. The Wall Street Journal later reported that a brief 2021 affair between Shanahan and Elon Musk played a role in the breakup.\n\nFamily health struggles have shaped much of Brin's philanthropy. His mother Eugenia's diagnosis with Parkinson's disease led him, in 2008, to donate to the University of Maryland School of Medicine, where she received treatment; Forbes reports his total giving toward Parkinson's research now exceeds $1 billion. Brin and Wojcicki ran The Brin Wojcicki Foundation together until 2014, after which Brin shifted his giving to the Sergey Brin Family Foundation and a donor-advised fund. Beyond Parkinson's research, the couple donated generously to The Michael J. Fox Foundation and gave $1 million to the Hebrew Immigrant Aid Society in 2009—the same organization that had helped his family decades earlier.\n\nPolitically, Brin has historically leaned Democratic, donating $5,000 to Barack Obama's 2012 reelection campaign and $30,800 to the DNC. Yet he was also present at Donald Trump's second inauguration, seated among Trump supporters and fellow tech titans. In December 2025, amid the 2026 California billionaire tax initiative, Brin and Page—whose combined worth stood at $520 billion—moved or dissolved 60 limited liability companies holding their assets out of the state.\n\nBrin's more personal indulgences include ownership of the superyacht Dragonfly, and he's spoken openly about his experiences with psychedelic drugs like psilocybin. That interest has translated into investment as well: he's backed Soneira Bio, a psychedelic pharmaceutical company developing ibogaine (SON-001) for potential medical use.\n\n## Recognition Along the Way\n\nBrin's contributions haven't gone unnoticed. In 2002, MIT Technology Review named him and Page to its TR100 list of top innovators under 35. The following year brought an honorary MBA from IE Business School, recognizing their \"entrepreneurial spirit,\" alongside recognition as Award Recipients and National Finalists for the EY Entrepreneur of the Year Award. In 2004, the pair received the prestigious Marconi Prize and were elected Fellows of the Marconi Foundation, honored \"for the invention that has fundamentally changed the way information is retrieved today.\" That same year, Brin picked up the American Academy of Achievement's Golden Plate Award in Chicago. In 2006, the Carnegie Corporation of New York named him among its inaugural class of Great Immigrants Award winners.\n\nThe accolades kept coming. In February 2009, Brin was inducted into the National Academy of Engineering—one of the highest honors an engineer can receive—specifically recognized \"for leadership in development of rapid indexing and retrieval of relevant information from the World Wide Web.\" Later that same year, Forbes ranked Brin and Page as the fifth most powerful people in the world. He's also appeared as a featured speaker at the World Economic Forum.\n\nFrom a Moscow apartment shadowed by antisemitism to the commanding heights of global technology and wealth, Sergey Brin's journey reads like a distinctly American story with a distinctly Russian prologue—one that reshaped how the world finds information, one search query at a time."
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "date": "1973-08-21",
+      "event": "birth",
+      "details": null
+    },
+    {
+      "date": "1997-09-15",
+      "event": "founded_company",
+      "details": "Google Search"
+    },
+    {
+      "date": "1998",
+      "event": "position_start",
+      "details": "board of directors member"
+    },
+    {
+      "date": "1998-09-04",
+      "event": "founded_company",
+      "details": "Google"
+    },
+    {
+      "date": "2005-01-01",
+      "event": "founded_company",
+      "details": "Google Summer of Code"
+    },
+    {
+      "date": "2013-01-01",
+      "event": "founded_company",
+      "details": "Breakthrough Prize in Mathematics"
+    },
+    {
+      "date": "2015-01-01",
+      "event": "founded_company",
+      "details": "Lighter Than Air Research"
+    },
+    {
+      "date": "2015-10-02",
+      "event": "founded_company",
+      "details": "Alphabet Inc."
+    }
+  ],
+  "related_links": {
+    "similar_wikipedia_pages": [
+      {
+        "title": "Larry Page",
+        "url": "https://en.wikipedia.org/wiki/Larry_Page"
+      },
+      {
+        "title": "History of Google",
+        "url": "https://en.wikipedia.org/wiki/History_of_Google"
+      },
+      {
+        "title": "Anne Wojcicki",
+        "url": "https://en.wikipedia.org/wiki/Anne_Wojcicki"
+      },
+      {
+        "title": "Stanford Digital Library Project",
+        "url": "https://en.wikipedia.org/wiki/Stanford_Digital_Library_Project"
+      },
+      {
+        "title": "Susan Wojcicki",
+        "url": "https://en.wikipedia.org/wiki/Susan_Wojcicki"
+      },
+      {
+        "title": "Massimo Marchiori",
+        "url": "https://en.wikipedia.org/wiki/Massimo_Marchiori"
+      },
+      {
+        "title": "Rajeev Motwani",
+        "url": "https://en.wikipedia.org/wiki/Rajeev_Motwani"
+      },
+      {
+        "title": "Héctor García-Molina",
+        "url": "https://en.wikipedia.org/wiki/H%C3%A9ctor_Garc%C3%ADa-Molina"
+      },
+      {
+        "title": "Kaltix",
+        "url": "https://en.wikipedia.org/wiki/Kaltix"
+      },
+      {
+        "title": "Breakthrough Prize in Life Sciences",
+        "url": "https://en.wikipedia.org/wiki/Breakthrough_Prize_in_Life_Sciences"
+      },
+      {
+        "title": "David Cheriton",
+        "url": "https://en.wikipedia.org/wiki/David_Cheriton"
+      },
+      {
+        "title": "Prabhakar Raghavan",
+        "url": "https://en.wikipedia.org/wiki/Prabhakar_Raghavan"
+      }
+    ],
+    "other_languages": {
+      "af": "Sergey Brin",
+      "am": "ሰርጌይ ብሪን",
+      "ar": "سيرجي برين",
+      "arz": "سيرجى برين",
+      "ast": "Serguéi Brin",
+      "az": "Sergey Brin",
+      "ban": "Sergey Brin",
+      "be": "Сяргей Міхайлавіч Брын",
+      "be-tarask": "Сяргей Брын",
+      "bg": "Сергей Брин",
+      "bn": "সের্গেই ব্রিন",
+      "ca": "Serguei Brin",
+      "ckb": "سێرگی برین",
+      "cs": "Sergey Brin",
+      "cv": "Брин Сергей Михайлович",
+      "da": "Sergej Brin",
+      "de": "Sergey Brin",
+      "el": "Σεργκέι Μπριν",
+      "eo": "Sergey Brin",
+      "es": "Serguéi Brin"
+    }
+  }
+}

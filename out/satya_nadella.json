@@ -1,0 +1,286 @@
+{
+  "query": "Satya Nadella",
+  "source": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Satya_Nadella",
+    "wikipedia_lang": "en",
+    "wikidata": "https://www.wikidata.org/wiki/Q7426870",
+    "wikidata_id": "Q7426870",
+    "fetched_at": "2026-07-15T02:50:18Z"
+  },
+  "name": {
+    "common": "Satya Nadella",
+    "full_birth_name": null,
+    "nicknames": [],
+    "aliases": [
+      "Bukkapuram Nadella Satyanarayana"
+    ],
+    "short_description": "Indian-American business executive (born 1967)"
+  },
+  "personal": {
+    "gender": "male",
+    "birth": {
+      "date": "1967-08-19",
+      "place": {
+        "wikidata_id": "Q1361",
+        "name": "Hyderabad",
+        "wikipedia": "https://en.wikipedia.org/wiki/Hyderabad"
+      }
+    },
+    "death": null,
+    "citizenship": [
+      "India",
+      "United States"
+    ],
+    "languages": [
+      "Telugu",
+      "English"
+    ],
+    "net_worth": null
+  },
+  "career": {
+    "occupations": [
+      "chief executive officer",
+      "computer scientist",
+      "engineer",
+      "manager",
+      "electrotechnician",
+      "entrepreneur"
+    ],
+    "employers": [
+      {
+        "wikidata_id": "Q2283",
+        "name": "Microsoft",
+        "wikipedia": "https://en.wikipedia.org/wiki/Microsoft"
+      },
+      {
+        "wikidata_id": "Q14647",
+        "name": "Sun Microsystems",
+        "wikipedia": "https://en.wikipedia.org/wiki/Sun_Microsystems"
+      }
+    ],
+    "positions_held": [
+      {
+        "title": "chief executive officer",
+        "of": null,
+        "start": "2014-02-04",
+        "end": null
+      }
+    ],
+    "business": {
+      "founded": [],
+      "ceo_of": [
+        {
+          "name": "Microsoft",
+          "wikidata_id": "Q2283",
+          "wikipedia": "https://en.wikipedia.org/wiki/Microsoft",
+          "inception": "1975-04-04"
+        }
+      ],
+      "chairperson_of": [],
+      "board_member_of": [
+        {
+          "name": "Microsoft",
+          "wikidata_id": "Q2283",
+          "wikipedia": "https://en.wikipedia.org/wiki/Microsoft",
+          "inception": "1975-04-04"
+        }
+      ],
+      "owner_of": []
+    }
+  },
+  "education": [
+    {
+      "wikidata_id": "Q6749812",
+      "name": "Manipal Institute of Technology",
+      "wikipedia": "https://en.wikipedia.org/wiki/Manipal_Institute_of_Technology"
+    },
+    {
+      "wikidata_id": "Q1755318",
+      "name": "University of Wisconsin–Milwaukee",
+      "wikipedia": "https://en.wikipedia.org/wiki/University_of_Wisconsin%E2%80%93Milwaukee"
+    },
+    {
+      "wikidata_id": "Q2963304",
+      "name": "Booth School of Business",
+      "wikipedia": "https://en.wikipedia.org/wiki/University_of_Chicago_Booth_School_of_Business"
+    },
+    {
+      "wikidata_id": "Q3630937",
+      "name": "Mangalore University",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mangalore_University"
+    },
+    {
+      "wikidata_id": "Q4095278",
+      "name": "Manipal Academy of Higher Education",
+      "wikipedia": "https://en.wikipedia.org/wiki/Manipal_Academy_of_Higher_Education"
+    }
+  ],
+  "family": {
+    "father": {
+      "wikidata_id": "Q135678397",
+      "name": "Bukkapuram Nadella Yugandhar",
+      "wikipedia": null
+    },
+    "mother": null,
+    "spouses": [],
+    "partners": [],
+    "children": [],
+    "siblings": []
+  },
+  "awards": [
+    "Pravasi Bharatiya Samman",
+    "Padma Bhushan in trade and industry",
+    "Financial Times Person of the Year",
+    "Time 100",
+    "CNN-News18 Indian of the Year"
+  ],
+  "social": {
+    "twitter_x": [
+      {
+        "handle": "satyanadella",
+        "url": "https://x.com/satyanadella"
+      }
+    ],
+    "linkedin": [
+      {
+        "handle": "satya-nadella-3145136",
+        "url": "https://www.linkedin.com/in/satya-nadella-3145136"
+      },
+      {
+        "handle": "satyanadella",
+        "url": "https://www.linkedin.com/in/satyanadella"
+      }
+    ],
+    "official_website": [
+      "https://news.microsoft.com/exec/satya-nadella/"
+    ]
+  },
+  "photos": {
+    "main": "https://upload.wikimedia.org/wikipedia/commons/7/78/MS-Exec-Nadella-Satya-2017-08-31-22_%28cropped%29.jpg",
+    "additional": [
+      {
+        "file": "File:Satya Nadella, CEO of Microsoft, with former CEOs Bill Gates, and Steve Ballmer.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Satya_Nadella%2C_CEO_of_Microsoft%2C_with_former_CEOs_Bill_Gates%2C_and_Steve_Ballmer.jpg",
+        "width": 3994,
+        "height": 2663
+      },
+      {
+        "file": "File:Satya-nadella-Signature-SD12 (transparent).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Satya-nadella-Signature-SD12_%28transparent%29.png",
+        "width": 448,
+        "height": 219
+      },
+      {
+        "file": "File:Microsoft Linux.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Microsoft_Linux.jpg",
+        "width": 800,
+        "height": 533
+      },
+      {
+        "file": "File:MS-Exec-Nadella-Satya-2017-08-31-22 (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/MS-Exec-Nadella-Satya-2017-08-31-22_%28cropped%29.jpg",
+        "width": 2119,
+        "height": 2708
+      }
+    ]
+  },
+  "biography": {
+    "summary": "Satya Narayana Nadella is an Indian-American business executive. He is the chairman and chief executive officer (CEO) of Microsoft, succeeding Steve Ballmer in 2014 as CEO and John W. Thompson in 2021 as chairman. Before becoming CEO, he was the executive vice president of Microsoft's cloud and enterprise group, responsible for building and running the company's computing platforms.",
+    "full_text": "Satya Narayana Nadella (born 19 August 1967) is an Indian-American business executive. He is the chairman and chief executive officer (CEO) of Microsoft, succeeding Steve Ballmer in 2014 as CEO and John W. Thompson in 2021 as chairman. Before becoming CEO, he was the executive vice president of Microsoft's cloud and enterprise group, responsible for building and running the company's computing platforms.\n\n\n== Early life ==\nSatya Narayana Nadella was born on 19 August 1967 in a Telugu Hindu family in Hyderabad. His father, Bukkapuram Nadella Yugandhar, was an Indian Administrative Service officer of the 1962 batch. His mother Prabhavati was a Sanskrit lecturer. Yugandhar hailed from Bukkapuram in Anantapur district of Andhra Pradesh; his own father had migrated to Bukkapuram from Nadella village in Guntur district (present-day Palnadu district) of Andhra Pradesh. \nNadella attended the Hyderabad Public School, Begumpet before receiving a bachelor's degree in electrical engineering from the Manipal Institute of Technology in Karnataka in 1988. He then traveled to the United States to study for an MS in computer science at the University of Wisconsin–Milwaukee, receiving his degree in 1990. He received an MBA from the University of Chicago Booth School of Business in 1997.\n\n\n== Career ==\n\n\n=== Sun Microsystems ===\nNadella worked at Sun Microsystems as a member of its technology staff before joining Microsoft in 1992.\n\n\n=== Microsoft ===\n\n\n==== 1992–2014 ====\n\nAt Microsoft, Nadella has led major projects that included the company's move to cloud computing and the development of one of the largest cloud infrastructures in the world.\nNadella worked as the senior vice-president of research and development (R&D) for the Online Services Division and vice-president of the Microsoft Business Division. Later, he was made the president of Microsoft's $19 billion Server and Tools Business and led a transformation of the company's business and technology culture from client services to cloud infrastructure and services. He has been credited for helping bring Microsoft's database, Windows Server and developer tools to its Azure cloud. The revenue from Cloud Services grew to $20.3 billion in June 2013 from $16.6 billion when he took over in 2011. He received $84.5 million in 2016 pay.\nIn 2013, Nadella's base salary was reportedly $669,167. Including stock bonuses, the total compensation stood at around $7.6 million.\nPrevious positions held by Nadella include:\n\nPresident of the Server & Tools Division (9 February 2011 – February 2014)\nSenior Vice-president of Research and Development for the Online Services Division (March 2007 – February 2011)\nVice-president of the Business Division\nCorporate Vice-president of Business Solutions and Search & Advertising Platform Group\nExecutive Vice-president of Cloud and Enterprise group\n\n\n==== Chief executive officer (2014–present) ====\nOn 4 February 2014, Nadella was announced as the new CEO of Microsoft, the third CEO in the company's history, following Bill Gates and Steve Ballmer.\nIn October 2014, Nadella attended an event on Women in Computing and courted controversy after he made a statement that women should not ask for a raise and should trust the system. Nadella was criticised for the statement and he later apologized on Twitter. He then sent an email to Microsoft employees admitting he was \"Completely wrong.\"\n\nNadella's tenure at Microsoft has emphasized working with companies and technologies with which Microsoft also competes, including Apple Inc., Salesforce, IBM, and Dropbox. In contrast to previous Microsoft campaigns against the Linux operating system, Nadella proclaimed that \"Microsoft ❤️ Linux\", and Microsoft joined the Linux Foundation as a Platinum member in 2016.\nUnder Nadella, Microsoft revised its mission statement to \"empower every person and every organization on the planet to achieve more\". He orchestrated a cultural shift at Microsoft by emphasizing empathy, collaboration, and 'growth mindset'. He has transformed Microsoft's corporate culture into one that emphasizes continual learning and growth.\nIn 2014, Nadella's first acquisition with Microsoft was of Mojang, a Swedish game company best known for the computer game Minecraft, for $2.5 billion. He followed that by purchasing Xamarin for an undisclosed amount. He oversaw the purchase of professional network LinkedIn in 2016 for $26.2 billion. On 26 October 2018, Microsoft acquired GitHub for US$7.5 billion.\nAs of November 2023, Microsoft stock had increased nearly tenfold since Nadella became CEO in 2014, with a 27% annual growth rate, ending a 14-year period of near zero growth.\nIn 2024, Nadella's compensation from Microsoft totaled $79.1 million, an increase of 63% over his 2023 compensation of $48.5 million.\nIn January 2026, Nadella demanded that people stop calling artificial intelligence \"slop\" and instead accept AI as the \"new equilibrium\" of human nature. The public reaction instead made people double down on the backlash, and the term \"Microslop\" became popular on social media, leading to it being labeled as a Streisand effect.\n\n\n==== Sports ====\nNadella, Soma Somasegar, Samir Bodas, Ashok Krishnamurthi, Sanjay Parthasarathy, and the GMR Group purchased the Seattle Orcas cricket team which is a part of 2023 Major League Cricket season.\n\n\n=== Boards and committees ===\nBoard of Directors, Starbucks (2017–2024)\nBoard of Trustees, Fred Hutchinson Cancer Center\nBoard of Trustees, University of Chicago\nChairman, The Business Council (2021 to 2022)\n\n\n== Awards and recognition ==\nIn 2018 and 2024, Nadella was a Time 100 honoree. In 2019, he was named Financial Times Person of the Year and Fortune Magazine Businessperson of the Year. In 2014, Nadella was awarded the CNN-News18 Indian of the Year and in 2020, was recognized as Global Indian Business Icon at CNBC-TV18's India Business Leader Awards. In 2015, the Government of India awarded Nadella the Pravasi Bharatiya Samman (awarded to Overseas Indians) and in 2022 the Padma Bhushan, the third highest civilian award in India.\nNadella was awarded an honorary PhD from the Georgia Institute of Technology in January 2024.\n\n\n== Personal life ==\nIn 1992, Nadella married Anupama Priyadarshini, the daughter of his father's Indian Administrative Service (IAS) batchmate. Both Nadella and Anupama are the only children from their parents. She was his junior at Manipal pursuing a B.Arch in the Faculty of Architecture. The couple have three children, a son (deceased) and two daughters, and live in Clyde Hill and Bellevue, Washington. His son Zain was a legally blind quadriplegic with cerebral palsy. Zain died in February 2022, at the age of 26. According to Nadella, being the father of a child with special needs was a turning point in his life. \nNadella is an avid reader of American and Indian poetry and enjoys cricket, having played on his school team. He credits cricket for improving his leadership skills. \nNadella and his wife Anupama are part of the ownership group of Seattle Sounders FC, a Major League Soccer club.\nIn 2017, Nadella published a book titled Hit Refresh, exploring his life and career at Microsoft. He announced that the profits from the book would go to Microsoft Philanthropies and through that to nonprofit organizations.\n\n\n== Publications ==\nHit Refresh: The Quest to Rediscover Microsoft's Soul and Imagine a Better Future for Everyone (2017). ISBN 978-0-06-265250-8 (audiobook ISBN 978-0-06-269480-5)\n\n\n== Notes ==\n\n\n== References ==\n\n\n== External links ==\n\nAppearances on C-SPAN\nProfile from Microsoft\nProfile on Forbes",
+    "rewrites": [
+      {
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "rewritten_at": "2026-07-15T03:00:30Z",
+        "source_chars_used": 7610,
+        "text": "# Satya Nadella: The Man Who Taught an Elephant to Dance in the Cloud\n\nWhen Satya Narayana Nadella took the reins at Microsoft in 2014, few could have predicted just how dramatically he'd reshape one of tech's most storied giants. Born on 19 August 1967 in Hyderabad into a Telugu Hindu family, Nadella's path to Silicon Valley stardom began in a household that valued both discipline and intellect. His father, Bukkapuram Nadella Yugandhar, served as an Indian Administrative Service officer from the 1962 batch, while his mother Prabhavati taught Sanskrit. The family's roots traced back to Bukkapuram in Andhra Pradesh's Anantapur district, though his grandfather had originally migrated there from a village called Nadella in what's now Palnadu district.\n\n## Building the Foundation\n\nYoung Satya's education followed a classic overachiever's trajectory. He attended Hyderabad Public School in Begumpet, then earned a bachelor's degree in electrical engineering from the Manipal Institute of Technology in Karnataka in 1988. Not content to stop there, he crossed the ocean to pursue a master's in computer science at the University of Wisconsin–Milwaukee, graduating in 1990. Years later, while already working, he'd add an MBA from the University of Chicago Booth School of Business in 1997—proof that his appetite for learning never really slowed down.\n\n## Cutting His Teeth in Tech\n\nBefore Microsoft became his professional home, Nadella spent time at Sun Microsystems as part of its technical staff. In 1992, he made the jump to Microsoft—a move that would eventually change the trajectory of both his life and the company itself.\n\n## Two Decades of Climbing\n\nNadella's rise through Microsoft's ranks between 1992 and 2014 was marked by an increasingly ambitious portfolio. He held roles as senior vice-president of R&D for the Online Services Division, vice-president of the Business Division, and eventually president of the massive $19 billion Server and Tools Business. It was in this last role that he really made his mark, steering the company away from its traditional client-services model toward cloud infrastructure. Under his leadership, cloud services revenue jumped from $16.6 billion in 2011 to $20.3 billion by June 2013—numbers that made Microsoft's board take serious notice. His base salary in 2013 was reportedly around $669,167, with total compensation including stock reaching approximately $7.6 million.\n\n## Taking the Throne\n\nOn 4 February 2014, Microsoft announced Nadella as its new CEO—only the third in company history, following legends Bill Gates and Steve Ballmer. It wasn't a smooth start for the new chief, however. That October, at an event focused on Women in Computing, Nadella stumbled badly, suggesting women shouldn't ask for raises and should instead trust \"the system\" to reward them fairly. The backlash was swift and fierce. Nadella apologized on Twitter and followed up with a company-wide email admitting he'd been \"completely wrong\"—an early lesson in humility that would inform his leadership style going forward.\n\nWhat followed was nothing short of a corporate transformation. Nadella flipped Microsoft's competitive posture on its head, embracing partnerships with companies the tech giant had once treated as rivals—Apple, Salesforce, IBM, Dropbox. Perhaps most strikingly, he reversed decades of Microsoft's hostility toward Linux, declaring \"Microsoft ❤️ Linux\" and bringing the company into the Linux Foundation as a Platinum member in 2016. He also rewrote Microsoft's mission statement to something more human-centered: \"empower every person and every organization on the planet to achieve more.\" Internally, he pushed a cultural shift built around empathy, collaboration, and what he called a \"growth mindset.\"\n\nThe acquisitions under his watch tell their own story of strategic ambition. His very first purchase as CEO was Mojang, the Swedish studio behind Minecraft, for $2.5 billion in 2014. He later added Xamarin to the portfolio, then orchestrated the blockbuster $26.2 billion acquisition of LinkedIn in 2016. In October 2018, Microsoft snapped up GitHub for $7.5 billion.\n\nThe results speak for themselves: by November 2023, Microsoft's stock had grown nearly tenfold since Nadella became CEO, posting a 27% annual growth rate and shattering a 14-year stretch of stagnation. His compensation reflected this success too—$79.1 million in 2024, a 63% jump from the $48.5 million he earned in 2023.\n\nNot every chapter has been without controversy, though. In January 2026, Nadella stirred up a social media storm when he insisted people stop calling artificial intelligence \"slop\" and instead accept it as the \"new equilibrium\" of human nature. The internet's response was the opposite of what he'd hoped—the term \"Microslop\" caught fire online, becoming a textbook case of the Streisand effect in action.\n\n## Beyond the Boardroom\n\nNadella's interests extend well beyond enterprise software. Along with Soma Somasegar, Samir Bodas, Ashok Krishnamurthi, Sanjay Parthasarathy, and the GMR Group, he became an owner of the Seattle Orcas cricket team, part of the 2023 Major League Cricket season.\n\nHis board memberships have been equally wide-ranging: he served on Starbucks' Board of Directors from 2017 to 2024, sits on the Board of Trustees for both the Fred Hutchinson Cancer Center and the University of Chicago, and chaired The Business Council from 2021 to 2022.\n\n## Recognition Pours In\n\nThe honors have accumulated steadily over the years. Time magazine named him to its Time 100 list in both 2018 and 2024. The Financial Times crowned him Person of the Year in 2019, the same year Fortune Magazine named him Businessperson of the Year. Back home in India, he received the CNN-News18 Indian of the Year title in 2014 and was recognized as Global Indian Business Icon at CNBC-TV18's India Business Leader Awards in 2020. The Indian government has honored him twice—with the Pravasi Bharatiya Samman in 2015 (given to Overseas Indians) and the Padma Bhushan in 2022, India's third-highest civilian award. In January 2024, the Georgia Institute of Technology awarded him an honorary PhD.\n\n## Life Outside Microsoft\n\nNadella's personal story is woven with both triumph and profound loss. In 1992, he married Anupama Priyadarshini, whose father had been his own father's IAS batchmate—both were only children in their families. She'd been his junior at Manipal, studying architecture. The couple settled in Washington state, splitting time between Clyde Hill and Bellevue, and raised three children together: a son and two daughters. Their son Zain was born legally blind with quadriplegic cerebral palsy; he passed away in February 2022 at just 26 years old. Nadella has spoken openly about how being Zain's father marked a turning point in his life, deepening his empathy and shaping his approach to leadership.\n\nAway from the demands of running a tech empire, Nadella finds solace in poetry—both American and Indian—and maintains a lifelong passion for cricket, a sport he played on his school team and credits with sharpening his leadership instincts. He and Anupama are also part of the ownership group behind Seattle Sounders FC, the Major League Soccer club.\n\nIn 2017, Nadella put pen to paper (with help, naturally) and published \"Hit Refresh,\" a book chronicling his life and career at Microsoft. True to his stated values, he announced that all profits would flow to Microsoft Philanthropies and, from there, to nonprofit organizations working to make a difference."
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "date": "1967-08-19",
+      "event": "birth",
+      "details": null
+    },
+    {
+      "date": "2014-02-04",
+      "event": "position_start",
+      "details": "chief executive officer"
+    }
+  ],
+  "related_links": {
+    "similar_wikipedia_pages": [
+      {
+        "title": "The Hyderabad Public School, Begumpet",
+        "url": "https://en.wikipedia.org/wiki/The_Hyderabad_Public_School%2C_Begumpet"
+      },
+      {
+        "title": "Shantanu Narayen",
+        "url": "https://en.wikipedia.org/wiki/Shantanu_Narayen"
+      },
+      {
+        "title": "Phil Spencer (business executive)",
+        "url": "https://en.wikipedia.org/wiki/Phil_Spencer_(business_executive)"
+      },
+      {
+        "title": "John W. Thompson",
+        "url": "https://en.wikipedia.org/wiki/John_W._Thompson"
+      },
+      {
+        "title": "Sanjay Parthasarathy",
+        "url": "https://en.wikipedia.org/wiki/Sanjay_Parthasarathy"
+      },
+      {
+        "title": "Sundar Pichai",
+        "url": "https://en.wikipedia.org/wiki/Sundar_Pichai"
+      },
+      {
+        "title": "Manipal Academy of Higher Education",
+        "url": "https://en.wikipedia.org/wiki/Manipal_Academy_of_Higher_Education"
+      },
+      {
+        "title": "Major League Cricket",
+        "url": "https://en.wikipedia.org/wiki/Major_League_Cricket"
+      },
+      {
+        "title": "Arvind Krishna",
+        "url": "https://en.wikipedia.org/wiki/Arvind_Krishna"
+      },
+      {
+        "title": "Hit Refresh",
+        "url": "https://en.wikipedia.org/wiki/Hit_Refresh"
+      },
+      {
+        "title": "Microsoft",
+        "url": "https://en.wikipedia.org/wiki/Microsoft"
+      },
+      {
+        "title": "Steve Ballmer",
+        "url": "https://en.wikipedia.org/wiki/Steve_Ballmer"
+      }
+    ],
+    "other_languages": {
+      "ar": "ساتيا نادالا",
+      "arz": "ساتيا نادالا",
+      "bg": "Сатя Надела",
+      "bn": "সত্য নাদেলা",
+      "ca": "Satya Nadella",
+      "ckb": "ساتیا نادێللا",
+      "cs": "Satya Nadella",
+      "da": "Satya Nadella",
+      "de": "Satya Nadella",
+      "el": "Σάτια Ναντέλα",
+      "es": "Satya Nadella",
+      "et": "Satya Nadella",
+      "fa": "ساتیا نادلا",
+      "fi": "Satya Nadella",
+      "fr": "Satya Nadella",
+      "gl": "Satya Nadella",
+      "he": "סאטיה נאדלה",
+      "hi": "सत्य नडेला",
+      "hu": "Satya Nadella",
+      "hy": "Սաթյա Նադելլա"
+    }
+  }
+}
