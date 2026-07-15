@@ -8,6 +8,8 @@
  *   - Файлы, уже обработанные ЭТОЙ ЖЕ моделью, пропускаются — так можно гонять
  *     разные модели по одним и тем же файлам и сравнивать результат.
  *   - --force перезаписывает реврайт текущей модели заново.
+ *   - Ответ, обрезанный лимитом токенов (stop_reason=max_tokens / finish_reason=length),
+ *     НЕ сохраняется — это ошибка, а не результат. Лечится увеличением MAX_TOKENS.
  *
  * Зависимостей нет — только Node.js 18+.
  *
@@ -99,19 +101,23 @@ async function callOpenAICompatible(env, system, user) {
   };
   // temperature шлём только если задана явно — новые модели её не принимают
   if (env.TEMPERATURE) payload.temperature = parseFloat(env.TEMPERATURE);
+  if (env.MAX_TOKENS) payload.max_tokens = parseInt(env.MAX_TOKENS, 10);
   const data = await httpPostJson(
     base.replace(/\/+$/, '') + '/v1/chat/completions',
     payload,
     { Authorization: `Bearer ${env.API_KEY}` },
   );
-  return data.choices[0].message.content;
+  const choice = data.choices[0];
+  return { text: choice.message.content, truncated: choice.finish_reason === 'length' };
 }
 
 async function callAnthropic(env, system, user) {
   const base = env.BASE_URL || 'https://api.anthropic.com';
+  // ВАЖНО: у современных моделей в max_tokens входят и «thinking»-токены,
+  // поэтому лимит нужен с запасом — иначе текст обрежется на полуслове.
   const payload = {
     model: env.MODEL,
-    max_tokens: parseInt(env.MAX_TOKENS || '4000', 10),
+    max_tokens: parseInt(env.MAX_TOKENS || '8000', 10),
     system,
     messages: [{ role: 'user', content: user }],
   };
@@ -122,7 +128,10 @@ async function callAnthropic(env, system, user) {
     payload,
     { 'x-api-key': env.API_KEY, 'anthropic-version': '2023-06-01' },
   );
-  return (data.content || []).map((block) => block.text || '').join('');
+  return {
+    text: (data.content || []).map((block) => block.text || '').join(''),
+    truncated: data.stop_reason === 'max_tokens',
+  };
 }
 
 function rewriteText(env, personName, bioText) {
@@ -157,8 +166,12 @@ async function processFile(filePath, env, force) {
   const sourceText = original.slice(0, maxChars);
   const name = data.name?.common || data.query || path.basename(filePath, '.json');
 
-  const newText = (await rewriteText(env, name, sourceText)).trim();
+  const result = await rewriteText(env, name, sourceText);
+  const newText = result.text.trim();
   if (!newText) return 'error_empty';
+  // Обрезанный лимитом ответ не сохраняем — при следующем запуске файл
+  // не будет считаться обработанным и реврайт повторится.
+  if (result.truncated) return 'error_truncated';
 
   const entry = {
     model,
@@ -232,6 +245,9 @@ async function main() {
     } else if (result === 'skip_no_bio') {
       console.log(`  – ${name}: нет биографии (пропуск)`);
       stats.skip++;
+    } else if (result === 'error_truncated') {
+      console.error(`  ✗ ${name}: ответ обрезан лимитом токенов — увеличьте MAX_TOKENS в .env и повторите`);
+      stats.error++;
     } else {
       console.error(`  ✗ ${name}: модель вернула пустой ответ`);
       stats.error++;
